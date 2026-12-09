@@ -1,26 +1,18 @@
-```bash
-$ whoami
-agung-prasetyo — Backend Engineer (Go / Node.js / TypeScript)
+# Agung Prasetyo
 
-$ cat about.txt
-Building scalable RESTful APIs, WebSocket services, and distributed
-microservices. Focused on PostgreSQL, MongoDB, and Redis optimization,
-with end-to-end ownership from API design to Helm/ArgoCD rollout.
-```
+Backend Engineer specializing in **Go (Golang)** and **Node.js / TypeScript** microservices. I build scalable RESTful APIs and WebSocket services, optimize PostgreSQL, MongoDB, and Redis workloads, and own features end-to-end from API design to Helm/ArgoCD deployment.
 
-```yaml
-# stack.yml
-backend:  [Go, Node.js, TypeScript, REST, WebSockets]
-data:     [PostgreSQL, MongoDB, Redis]
-infra:    [Docker, Kubernetes, Helm, ArgoCD, Git]
-testing:  [Testcontainers, mockgen, Unit & Integration Tests]
-frontend: [React, Svelte, Flutter]
-```
+## Tech Stack
+- **Backend:** Go (Golang), Node.js, TypeScript, RESTful APIs, WebSockets
+- **Databases & Cache:** PostgreSQL, MongoDB, Redis
+- **Infrastructure & Testing:** Docker, Kubernetes, Helm, ArgoCD, Testcontainers, mockgen
+- **Frontend & Mobile:** React, Svelte, Flutter
 
-### `./projects`
-- **[POS Kasir](https://github.com/agpprastyo/POS-kasir)** — Full-stack Point of Sales (`Go/Fiber`, `React`, `PostgreSQL`, `Docker`). 50+ RESTful APIs, RBAC, JWT, and Midtrans cashless payments.
+## Projects
+- **[POS Kasir](https://github.com/agpprastyo/POS-kasir)** — Full-stack Point of Sales platform built with Go (Fiber), React, PostgreSQL, and Docker, featuring 50+ RESTful APIs, RBAC, JWT authentication, and Midtrans cashless payment integration.
 - **[Kinetiq](https://github.com/agpprastyo/kinetiq)** — Modern developer workspace and workflow platform built for fast, reliable engineering workflows.
 
----
-
-`web:` [agprastyo.com](https://agprastyo.com) · `in:` [linkedin.com/in/agprastyo](https://linkedin.com/in/agprastyo) · `mail:` [prasetyo.agpr@gmail.com](mailto:prasetyo.agpr@gmail.com)
+## Links
+- Portfolio: [agprastyo.com](https://agprastyo.com)
+- LinkedIn: [linkedin.com/in/agprastyo](https://linkedin.com/in/agprastyo)
+- Email: [prasetyo.agpr@gmail.com](mailto:prasetyo.agpr@gmail.com)
